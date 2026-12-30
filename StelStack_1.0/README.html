@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title translate="no" class="notranslate">StelStack — Guia d'ús</title>
+  <style>
+    :root {
+      --bg: #181818;
+      --panel: #232323;
+      --card: #1c1c1c;
+      --border: #32353d;
+      --text: #e4e5e7;
+      --heading: #e8eaed;
+      --muted: #9498a1;
+      --accent: #4c9aff;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      gap: 18px;
+    }
+    header, section {
+      background: var(--panel);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .brand svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      display: block;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 650;
+      color: var(--heading);
+      line-height: 1.15;
+    }
+    .brand small {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--heading);
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--heading);
+    }
+    p { margin: 0 0 12px; }
+    p:last-child, ul:last-child, ol:last-child { margin-bottom: 0; }
+    ul, ol { margin: 0 0 12px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .lead { color: var(--text); font-size: 16px; margin-bottom: 14px; }
+    .callout {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .card strong {
+      display: block;
+      color: var(--heading);
+      margin-bottom: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      background: var(--card);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    th, td {
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      color: var(--heading);
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.03);
+    }
+    tr:last-child td { border-bottom: none; }
+    kbd {
+      display: inline-block;
+      padding: 2px 7px;
+      font-size: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--heading);
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.94em;
+      color: var(--heading);
+    }
+    .note { color: var(--muted); font-size: 14px; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand notranslate" translate="no">
+        <svg viewBox="0 0 200 200" fill="none" aria-label="StelStack">
+          <defs>
+            <linearGradient id="ssOuterA" x1="168" y1="36" x2="178" y2="146" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#005bff" />
+              <stop offset="100%" stop-color="#0066ff" />
+            </linearGradient>
+            <linearGradient id="ssOuterB" x1="126" y1="190" x2="190" y2="72" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#3c86ff" />
+              <stop offset="65%" stop-color="#adcaff" />
+              <stop offset="100%" stop-color="#eef4ff" stop-opacity="0.7" />
+            </linearGradient>
+            <linearGradient id="ssMidA" x1="82" y1="44" x2="122" y2="164" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#5d9bff" />
+              <stop offset="30%" stop-color="#0060ff" />
+              <stop offset="100%" stop-color="#0057ff" />
+            </linearGradient>
+            <linearGradient id="ssMidB" x1="82" y1="164" x2="82" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#eef4ff" stop-opacity="0.7" />
+              <stop offset="45%" stop-color="#7eb0ff" />
+              <stop offset="100%" stop-color="#0060ff" />
+            </linearGradient>
+            <linearGradient id="ssInner" x1="60" y1="86" x2="84" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0059ff" />
+              <stop offset="72%" stop-color="#1970ff" />
+              <stop offset="100%" stop-color="#dce9ff" stop-opacity="0.75" />
+            </linearGradient>
+          </defs>
+          <path d="M 167 36 A 92 92 0 1 0 128 188" stroke="url(#ssOuterA)" stroke-width="11" stroke-linecap="round" />
+          <path d="M 128 188 A 92 92 0 0 0 188 70" stroke="url(#ssOuterB)" stroke-width="11" stroke-linecap="round" />
+          <path d="M 84 34 A 68 68 0 0 1 124 164" stroke="url(#ssMidA)" stroke-width="10.5" stroke-linecap="round" />
+          <path d="M 82 166 A 68 68 0 0 1 84 34" stroke="url(#ssMidB)" stroke-width="10.5" stroke-linecap="round" />
+          <path d="M 60 85 A 43 43 0 1 0 85 59" stroke="url(#ssInner)" stroke-width="10" stroke-linecap="round" />
+          <polygon points="100,74 106,94 126,100 106,106 100,126 94,106 74,100 94,94" fill="#005cff" />
+        </svg>
+        <div>
+          <h1>StelStack</h1>
+          <small>STAR TRAIL STACKER</small>
+        </div>
+      </div>
+      <p class="lead">
+        Aplicació web per crear fotografies de traces d'estrelles (circumpolars) directament des del navegador,
+        sense instal·lar res i sense pujar cap imatge a internet. Tot funciona en un únic fitxer
+        <code>StelStack.html</code> compatible amb Linux, Windows i Mac.
+      </p>
+      <p class="note">
+        Pots traduir aquesta guia a qualsevol idioma amb el traductor integrat del teu navegador.
+      </p>
+    </header>
+
+    <section>
+      <h2>Com començar en un minut</h2>
+      <ol>
+        <li>Obre el fitxer <code>StelStack.html</code> amb un navegador modern.</li>
+        <li>Afegeix les teves fotografies amb <strong>Afegeix imatges</strong> o arrossegant-les a la finestra. Si només vols provar el programa, prem <strong>Exemple</strong> per carregar una seqüència sintètica de 20 fotos amb estrelles, muntanyes, un meteor, un avió i un píxel calent.</li>
+        <li>Tria l'eina al panell dret: <strong>Apilat seqüencial</strong> (moltes fotos) o <strong>Una sola foto</strong> (traces creades a partir d'una única fotografia).</li>
+        <li>Ajusta les opcions, prem <strong>Processa</strong> (o <strong>Crea el rastre</strong>) i guarda el resultat amb <strong>Desa</strong>.</li>
+      </ol>
+      <p class="note">
+        Si deixes el ratolí quiet dos segons sobre qualsevol títol o control del panell dret apareix una explicació breu.
+        El botó <strong>?</strong> de la barra superior obre el manual complet.
+      </p>
+    </section>
+
+    <section>
+      <h2>Flux de treball recomanat: JPG + opció híbrida de 16 bits</h2>
+      <p>
+        <span translate="no" class="notranslate">StelStack</span> està pensat per treballar amb
+        <strong>fotografies JPG ja revelades prèviament</strong> (color, exposició, balanç de blancs i reducció de soroll).
+        Això permet carregar centenars de fotogrames de pressa i apilar-los amb fluïdesa.
+      </p>
+      <div class="callout">
+        <strong>Opció híbrida amb 16 bits només per a la foto base</strong><br>
+        Si vols més marge per retocar després les ombres del paisatge o els degradats suaus del cel al teu revelador,
+        no cal convertir tota la seqüència: pots carregar <strong>només la foto base</strong> en
+        <strong>PNG (16 bits)</strong> o <strong>TIFF RGB (16 bits)</strong> (sense comprimir o amb Deflate/ZIP, com exporten
+        Darktable o RapidRAW) i mantenir tota la resta de la seqüència en JPG.
+      </div>
+      <ul>
+        <li>A <strong>Apilat seqüencial</strong>, activa <strong>Imatge base (paisatge)</strong> dins de l'efecte cometa i tria quina foto fa de base: es mantindrà sencera i fora del degradat perquè el paisatge i el to del cel conservin la informació de 16 bits.</li>
+        <li>A <strong>Una sola foto</strong>, carrega directament la imatge <strong>Base</strong> en PNG o TIFF de 16 bits.</li>
+        <li>A l'hora de guardar, tria <strong>PNG (16 bits)</strong> o <strong>TIFF (16 bits)</strong> (més ràpid d'escriure, però més pesat en disc). Si la foto base portava perfil de color incrustat, es conserva en exportar.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Treballar ràpid amb càmeres de molta resolució</h2>
+      <p>
+        Pots afegir centenars de fotos de cop: la llista mostra els noms al moment i va creant les miniatures en segon pla
+        respectant l'orientació vertical o horitzontal de cada imatge.
+      </p>
+      <p>Al racó inferior esquerre del visor tens el selector d'escala de treball:</p>
+      <div class="grid">
+        <div class="card">
+          <strong>15 % i 25 %</strong>
+          Ideals per provar ajustos, revisar la composició i pintar correccions molt de pressa, fins i tot amb fitxers de 24 MP o 61 MP.
+        </div>
+                <div class="card">
+          <strong>50 %</strong>
+          Equilibri còmode entre detall i rapidesa mentre acabes de polir la imatge.
+        </div>
+        <div class="card">
+          <strong>100 % (Original)</strong>
+          Per al render final a resolució completa. Totes les pinzellades fetes en una escala petita es reapliquen automàticament al 100 %.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Eina 1: Apilat seqüencial</h2>
+      <h3>Modes de fusió</h3>
+      <table>
+        <thead>
+          <tr><th>Mode</th><th>Per a què serveix</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Aclarir</strong></td><td>Conserva el punt més brillant de cada foto per dibuixar les traces d'estrelles.</td></tr>
+          <tr><td><strong>Enfosquir</strong></td><td>Conserva el punt més fosc de cada foto.</td></tr>
+          <tr><td><strong>Mitjana</strong></td><td>Promitja la seqüència per suavitzar el cel i reduir el soroll.</td></tr>
+          <tr><td><strong>Diferència</strong></td><td>Destaca el que canvia d'un fotograma al següent, com meteors o satèl·lits.</td></tr>
+          <tr><td><strong>Cometa avançat</strong></td><td>Atenua la cua al llarg de la seqüència i afegeix un capçal brillant a la punta.</td></tr>
+        </tbody>
+      </table>
+      <h3>Ajustos i neteja</h3>
+      <ul>
+        <li><strong>Efecte cometa (esvaïment):</strong> interruptor independent compatible amb tots els modes de fusió, amb quatre corbes (lineal, quadràtica, sigmoide i exponencial) i controls d'entrada i sortida.</li>
+        <li><strong>Imatge base (paisatge):</strong> interruptor propi per protegir el terra i la tonalitat del cel en qualsevol mode de fusió i excloure aquesta foto de la corba d'esvaïment.</li>
+        <li><strong>Omplir espais buits:</strong> uneix els petits talls que deixa l'obturador emparellant cada estrella amb la seva posició al fotograma següent, sense ajuntar traces paral·leles.</li>
+        <li><strong>Resta de fotograma fosc:</strong> permet restar una foto feta amb la tapa posada per reduir soroll tèrmic i píxels calents fixos.</li>
+        <li><strong>Filtre d'avions i satèl·lits:</strong> detecta rastres rectes respecte als fotogrames veïns i els marca amb ✈ i un requadre groc. Pots clicar la icona per descartar un fals positiu o prémer <strong>Marca</strong> (tecla <kbd>M</kbd>) per marcar manualment les imatges durant l'apilament. Això ajudarà a localitzar millor les imatges afectades per avions a la pila de la dreta.</li>
+        <li><strong>Pinzell corrector per lots:</strong> pinta amb vora suau sobre el resultat o sobre una foto concreta, acumula traços i aplica'ls tots de cop amb <strong>Aplicar correccions</strong> (segon valor més brillant, mediana o negre pur).</li>
+        <li><strong>Exportació pas a pas:</strong> opció <strong>Guardar cada pas</strong> per descarregar la seqüència de creixement i muntar un vídeo externament.</li>
+      </ul>
+      </section>
+        <section>
+      <h2>Eina 2: Una sola foto (circumpolar sintètica)</h2>
+      <p>
+        Pensada per generar traces d'estrelles a partir d'una única fotografia nocturna acompanyada d'una màscara en blanc i negre generada amb un programa de revelat
+        (totalment blanc per al cel on giren les estrelles, negre per al paisatge quiet i grisos si cal per suavitzar l'horitzó).
+      </p>
+      <ul>
+        <li><strong>Centre de rotació (pol celeste):</strong> marca el pol fent clic o arrossegant sobre la imatge, o escriu coordenades exactes (fins i tot fora dels marges de la foto).</li>
+        <li><strong>Aïllament d'estrelles i control de soroll:</strong> separa les estrelles del fons perquè els degradats del cel i la contaminació lumínica no girin, atenua píxels aïllats de soroll i evita el punt gruixut estàtic al centre de la traça.</li>
+        <li><strong>Arc, detall i òptica:</strong> rotació simultània cap a esquerra i dreta fins a 180°, quatre passos angulars (ràpid, estàndard, fi i ultra), correcció radial per a gran angular i corba d'esvaïment als extrems.</li>
+        <li><strong>Vídeo timelapse opcional:</strong> permet generar un vídeo de 10 segons a 24 fps (240 fotogrames) de principi a fi en <strong>Full HD (1920 px)</strong> o <strong>4K (3840 px)</strong>, descarregat automàticament en acabar (MP4 o WebM segons el suport del navegador).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Dreceres útils</h2>
+      <table>
+        <thead>
+          <tr><th>Drecera</th><th>Acció</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><kbd>Roda del ratolí</kbd></td><td>Apropar o allunyar la imatge mantenint l'enquadrament en canviar de foto.</td></tr>
+          <tr><td><kbd>Ctrl</kbd> + clic esquerre</td><td>Desplaçar la vista mentre el pinzell corrector està actiu.</td></tr>
+          <tr><td><kbd>Ctrl</kbd> + <kbd>A</kbd></td><td>Alterna entre seleccionar i desseleccionar totes les imatges de la llista.</td></tr>
+          <tr><td><kbd>F</kbd> / <kbd>1</kbd></td><td>Ajustar la imatge a la finestra o veure-la al 100 %.</td></tr>
+          <tr><td><kbd>M</kbd></td><td>Marcar manualment la foto actual mentre l'apilat està en marxa.</td></tr>
+          <tr><td><kbd>R</kbd> / <kbd>Esc</kbd></td><td>Mostrar el resultat apilat o aturar un procés en curs.</td></tr>
+        </tbody>
+      </table>
+      <p class="note">
+        El botó <strong>Reinicia</strong> torna tots els controls i memòries temporals al seu estat inicial sense recarregar la pàgina,
+        conservant el color d'accent que hagis triat a Preferències.
+      </p>
+    </section>
+
+    <footer>
+      <span translate="no" class="notranslate">StelStack</span> · Versió web autocontinguda
+    </footer>
+  </main>
+</body>
+</html>
+
+
