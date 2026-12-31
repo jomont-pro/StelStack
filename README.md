@@ -43,12 +43,12 @@ https://github.com/user-attachments/assets/7ce134ce-25fe-4123-bffc-fa4f65a663da
 Com que no té dependències ni procés de compilació, no cal instal·lar res al sistema. Tens tres maneres d'obrir-lo:
 
 ### Opció 1: Ús directe en local (recomanada)
-1. Descarrega el repositori (botó verd **Code → Download ZIP** a GitHub) i descomprimeix la carpeta, o clona'l des del terminal:
-   ```bash
-   git clone --depth 1 --filter=blob:none --sparse https://github.com && cd StelStack && git sparse-checkout set StelStack_1.0
+Descarrega el repositori (botó verd **Code → Download ZIP** a GitHub) i descomprimeix la carpeta, o clona'l des del terminal:
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com && cd StelStack && git sparse-checkout set StelStack_1.0
 
-   ```
-2. Obre el fitxer `app/StelStack.html` (per llançar StelStack) o `app/README.html` (per veure la documentació) fent doble clic o arrossegant-lo a un navegador modern (Chrome, Edge, Brave o Firefox). Funciona igual a Linux i a Windows, fins i tot sense connexió a internet.
+```
+Obre el fitxer `app/StelStack.html` (per llançar StelStack) o `app/README.html` (per veure la documentació) fent doble clic o arrossegant-lo a un navegador modern (Chrome, Edge, Brave o Firefox). Funciona igual a Linux i a Windows, fins i tot sense connexió a internet.
 
 ### Opció 2: Amb l'enllaç directe a la pàgina
 Posant l'enllaç de la pàgina de GitHub obriràs directament el programa, aquest es carregarà al teu navegador i ja podràs treballar tranquil·lament en local:
