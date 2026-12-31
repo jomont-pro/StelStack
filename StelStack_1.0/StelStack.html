@@ -6510,7 +6510,7 @@ async function startCircumpolar() {
         actx.globalCompositeOperation = "lighten";
         actx.globalAlpha = wt > 1 ? 1 : wt;
         actx.translate(px, py);
-        actx.rotate((arc.angles[i] * Math.PI) / 180);
+        actx.rotate((-arc.angles[i] * Math.PI) / 180);
         actx.translate(-px, -py);
         actx.drawImage(layer, 0, 0);
         actx.restore();
