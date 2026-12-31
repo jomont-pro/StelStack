@@ -44,7 +44,7 @@ Com que no té dependències ni procés de compilació, no cal instal·lar res a
 ### Opció 2: Amb l'enllaç directe a la pàgina
 Posant l'enllaç de la pàgina de GitHub obriràs directament el programa, aquest es carregarà al teu navegador i ja podràs treballar tranquil·lament en local:
 ```text
-https://github.io](https://jomont-pro.github.io/StelStack/
+https://jomont-pro.github.io/StelStack/
 ```
 
 ### Opció 3: Des del navegador amb GitHub Pages
