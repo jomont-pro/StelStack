@@ -45,7 +45,8 @@ Com que no té dependències ni procés de compilació, no cal instal·lar res a
 ### Opció 1: Ús directe en local (recomanada)
 1. Descarrega el repositori (botó verd **Code → Download ZIP** a GitHub) i descomprimeix la carpeta, o clona'l des del terminal:
    ```bash
-   git clone https://github.com
+   git clone --depth 1 --filter=blob:none --sparse https://github.com && cd StelStack && git sparse-checkout set StelStack_1.0
+
    ```
 2. Obre el fitxer `app/StelStack.html` (per llançar StelStack) o `app/README.html` (per veure la documentació) fent doble clic o arrossegant-lo a un navegador modern (Chrome, Edge, Brave o Firefox). Funciona igual a Linux i a Windows, fins i tot sense connexió a internet.
 
