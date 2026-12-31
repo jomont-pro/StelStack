@@ -32,6 +32,3 @@ Tot el processament continua fent-se al teu ordinador; cap imatge no es puja a c
 - Prem **Exemple** a la barra superior per generar 20 fotogrames sintètics i provar les eines sense haver de carregar fotos pròpies.
 - Prem la icona **`?`** per obrir el manual integrat i la taula completa de dreceres de teclat (`Ctrl + A` / `Cmd + A`, zoom amb la roda del ratolí i desplaçament arrossegant o amb `Ctrl + Clic esquerre`).
 
-## Nota per a desenvolupament
-
-Tot el codi HTML, CSS i JavaScript/Canvas resideix directament a `app/index.html`. No cal cap servidor local ni cap compilador per modificar-lo: desa els canvis i recarrega la pestanya del navegador.
