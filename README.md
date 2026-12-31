@@ -19,7 +19,7 @@ Com que no té dependències ni procés de compilació, no cal instal·lar res a
    ```bash
    git clone https://github.com
    ```
-2. Obre el fitxer `app/index.html` fent doble clic o arrossegant-lo a un navegador modern (Chrome, Edge, Brave o Firefox). Funciona igual a Linux i a Windows, fins i tot sense connexió a internet.
+2. Obre el fitxer `app/StelStack.html` (per llançar StelStack) o `app/README.html` (per veure la documentació) fent doble clic o arrossegant-lo a un navegador modern (Chrome, Edge, Brave o Firefox). Funciona igual a Linux i a Windows, fins i tot sense connexió a internet.
 
 ### Opció 2: Des del navegador amb GitHub Pages
 Si actives GitHub Pages al repositori, el pots obrir directament des de:
