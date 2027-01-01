@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/7ce134ce-25fe-4123-bffc-fa4f65a663da
 Com que no té dependències ni procés de compilació, no cal instal·lar res al sistema. Tens més d'una manera d'obrir-lo:
 
 ### Opció 1: Ús directe en local (recomanada)
-Descarrega el repositori (botó verd **Code → Download ZIP** a GitHub) i descomprimeix la carpeta, guarda-la a on vulguis. Per obrir el programa ves a StelStack-main/StelStack_1.0 i clicar a StelStack.html o botó dret per obrir-lo amb el teu navegador preferit Firefox, Brave, Chrome...
+Descarrega el repositori (botó verd **Code → Download ZIP** a GitHub) i descomprimeix la carpeta, guarda-la a on vulguis. Per obrir el programa ves a StelStack-main/StelStack_1.0 i clica a StelStack.html o botó dret per obrir-lo amb el teu navegador preferit Firefox, Brave, Chrome...
 ### Opció 2: clona'l des del terminal
 #### Per Linux, MacOs i Git Bash
 ```bash
