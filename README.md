@@ -1,5 +1,5 @@
 <h1>
-  <img src="./logo.png" alt="Logo de StelStack" width="47" align="absmiddle" />
+  <img src="./StelStack_1.0/StelStack_logo.png" alt="Logo de StelStack" width="47" align="absmiddle" />
   StelStack
 </h1>
 
