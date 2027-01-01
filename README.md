@@ -2,15 +2,6 @@
 
 **StelStack** és una aplicació web per apilar traces d'estrelles (*startrails*) i crear circumpolars sintètiques directament al navegador. Funciona íntegrament en local, sense servidors ni dependències externes, i tot el programa viu en un únic fitxer (`app/StelStack.html`) compatible amb Linux, Windows i Mac.
 
-
-
-
-
-https://github.com/user-attachments/assets/897e32c4-1616-4e27-85b9-5443fbc6f9b0
-
-
-
-
 ## De què va
 
 
