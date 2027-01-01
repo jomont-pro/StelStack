@@ -9,7 +9,7 @@
 
 
 ### Apilat seqüencial d'estrelles (multi-fotograma)
-Autèntic apilador, processa les fotos una a una i les fusiona en una sola. Per això, utilitza resolucions proxy per tal d'estalviar memòria (`15%`, `25%`, `50%` i `100%`). Inclou resta de *Dark Frame*, modes `Lighten`, `Average` i `Gap Filling`, efecte cometa amb 4 corbes (Lineal, Quadràtica, Sigmoide i Exponencial), imatge base de paisatge desacoplada de 16 bits (opcional), detecció automàtica d'avions i satèl·lits (`4.5σ` a `12.0σ`) i pinzell corrector per lots. També permet exportar pas a pas per muntar timelapses.
+Autèntic apilador, processa les fotos una a una i les fusiona en una sola. Per això, utilitza resolucions proxy per tal d'estalviar memòria (`15%`, `25%`, `50%` i `100%`). Inclou resta de *Dark Frame*, modes de fusió `Lighten`, `Average` i `Gap Filling`, efecte cometa amb 4 corbes (Lineal, Quadràtica, Sigmoide i Exponencial), imatge base de paisatge desacoplada de 16 bits (opcional), detecció automàtica d'avions i satèl·lits (`4.5σ` a `12.0σ`) i pinzell corrector per lots. També permet exportar pas a pas per muntar timelapses.
 
 
 
