@@ -33,16 +33,20 @@ Descarrega el repositori (botó verd **Code → Download ZIP** a GitHub) i desco
 #### Per Linux, MacOs i Git Basc
 ```bash
 H=github.com
-git clone --depth 1 --filter=blob:none --sparse https://$H/jomont-pro/StelStack.git
+git clone --depth 1 --filter=blob:none --no-checkout https://$H/jomont-pro/StelStack.git
 cd StelStack
-git sparse-checkout set StelStack_1.0
+git sparse-checkout set --no-cone '/StelStack_1.0/'
+git checkout
+
 ```
 #### Per Windows (PowerShell)
 ```bash
 $H = "github.com"
-git clone --depth 1 --filter=blob:none --sparse "https://$H/jomont-pro/StelStack.git"
+git clone --depth 1 --filter=blob:none --no-checkout "https://$H/jomont-pro/StelStack.git"
 cd StelStack
-git sparse-checkout set StelStack_1.0
+git sparse-checkout set --no-cone '/StelStack_1.0/'
+git checkout
+
 ```
 Quan el tinguis descarregat, entra a la carpeta StelStack/StelStack_1.0 i clica el fitxer `StelStack.html` (per llançar StelStack) o `README.html` (per veure la documentació) fent doble clic o arrossegant-lo a un navegador modern (Chrome, Edge, Brave o Firefox). Funciona igual a Linux, Mac i Windows, fins i tot sense connexió a internet.
 
