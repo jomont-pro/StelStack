@@ -26,7 +26,7 @@ https://github.com/user-attachments/assets/7ce134ce-25fe-4123-bffc-fa4f65a663da
 
 ## Instal·lació i posada en marxa
 
-Com que no té dependències ni procés de compilació, no cal instal·lar res al sistema. Tens tres maneres d'obrir-lo:
+Com que no té dependències ni procés de compilació, no cal instal·lar res al sistema. Tens més d'una manera d'obrir-lo:
 
 ### Opció 1: Ús directe en local (recomanada)
 Descarrega el repositori (botó verd **Code → Download ZIP** a GitHub) i descomprimeix la carpeta, o clona'l des del terminal:
