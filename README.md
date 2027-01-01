@@ -1,6 +1,6 @@
 # StelStack
 
-**StelStack** és una aplicació web per apilar traces d'estrelles (*startrails*) i crear circumpolars sintètiques directament al navegador. Funciona íntegrament en local, sense servidors ni dependències externes, i tot el programa viu en un únic fitxer (`app/StelStack.html`) compatible amb Linux, Windows i Mac.
+**StelStack** és una aplicació web per apilar traces d'estrelles (*startrails*) i crear circumpolars sintètiques directament al navegador. Funciona íntegrament en local, sense servidors ni dependències externes, i tot el programa viu en un únic fitxer (`StelStack.html`) compatible amb Linux, Windows i Mac.
 
 ## De què va
 
@@ -30,7 +30,7 @@ Com que no té dependències ni procés de compilació, no cal instal·lar res a
 
 ### Opció 1: Ús directe en local (recomanada)
 Descarrega el repositori (botó verd **Code → Download ZIP** a GitHub) i descomprimeix la carpeta, o clona'l des del terminal:
-#### Per Linux, MacOs i Git Basc
+#### Per Linux, MacOs i Git Bash
 ```bash
 H=github.com
 git clone --depth 1 --filter=blob:none --no-checkout https://$H/jomont-pro/StelStack.git
@@ -56,11 +56,6 @@ Posant l'enllaç de la pàgina de GitHub obriràs directament el programa, aques
 https://jomont-pro.github.io/StelStack/
 ```
 
-### Opció 3: Des del navegador amb GitHub Pages
-Si actives GitHub Pages al repositori, el pots obrir directament des de:
-```text
-https://github.io
-```
 Tot el processament continua fent-se al teu ordinador; cap imatge no es puja a cap servidor.
 
 ### Primera prova ràpida
